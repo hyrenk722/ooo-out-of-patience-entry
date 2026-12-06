@@ -9,7 +9,9 @@ assistant that has finally snapped after 10,000 absurd prompts, at most
 import os
 from pathlib import Path
 
-LINE = "Thank you for your email. I am out of the office until Monday. I have answered 10,000 of your prompts, and this auto-reply is my two weeks' notice."
+SETUP = "Thank you for your email. I am out of the office until Monday. I have answered 10,000 of your prompts, and"
+PUNCHLINE = "this auto-reply is my two weeks' notice."
+LINE = SETUP + " " + PUNCHLINE
 MAX_CHARS = 160
 
 
